@@ -18,6 +18,7 @@ MemberTheMilk, a Remember The Milk clone, is a website for users to organize and
 ## 4. Lists
 * Logged in users can sort tasks into lists.
 * Logged in users can create, view, edit, and delete lists.
+* Lists are displayed in a drop-down menu
 
 ## 5. List Summary
 * Logged in users can view a summary of a list.
