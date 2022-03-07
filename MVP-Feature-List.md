@@ -21,24 +21,24 @@ MemberTheMilk, a Remember The Milk clone, is a website for users to organize and
 * All users can view lists.
 
 ## 5. List Summary
-Logged in users can fauxlike fauxtweets and fauxcomments.
-Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
-All users can see how many users have fauxliked a fauxtweet or fauxcomment.
+* Logged in users can fauxlike fauxtweets and fauxcomments.
+* Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
+* All users can see how many users have fauxliked a fauxtweet or fauxcomment.
 
 ## 6. Search
-Logged in users can add fauxtags to their fauxtweets.
-All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
+* Logged in users can add fauxtags to their fauxtweets.
+* All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
 
 ## 7. Production README
-Brief explanation of what the app is and does.
-How to start development environment
-Technologies used
-Link to live site
-Link to Wiki docs
-Discussion of two features that show off the team's technical abilities
-Discussion of both challenges faced and the way the team solved them
-Code snippets to highlight the best code
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
 
 ## 8. Bonus Features
-Display a list of recent commonly used fauxtags.
-Users can search for other users to view all of their fauxtweets.
+* Display a list of recent commonly used fauxtags.
+* Users can search for other users to view all of their fauxtweets.
