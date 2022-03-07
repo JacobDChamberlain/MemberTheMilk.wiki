@@ -25,8 +25,8 @@ MemberTheMilk, a Remember The Milk clone, is a website for users to organize and
 * Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
 * All users can see how many users have fauxliked a fauxtweet or fauxcomment.
 
-## 6. Search ******
-* Logged in users can search for tasks.
+## 6. Search
+* Logged in users can search for tasks by keyword or phrase.
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
