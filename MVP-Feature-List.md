@@ -17,8 +17,8 @@ MemberTheMilk, a Remember The Milk clone, is a website for users to organize and
 
 ## 4. List
 * Logged in users can sort tasks into lists.
-** Logged in users can edit and delete their own lists.
-All users can view fauxcomments on fauxtweets.
+* Logged in users can edit and delete their own lists.
+> All users can view fauxcomments on fauxtweets.
 
 ## 5. List Summary
 Logged in users can fauxlike fauxtweets and fauxcomments.
