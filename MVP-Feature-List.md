@@ -15,17 +15,17 @@ MemberTheMilk, a Remember The Milk clone, is a website for users to organize and
 * Logged in users can edit and delete their own tasks.
 * All users can view a sampling of the most recent tasks.
 
-## 4. List
+## 4. Lists
 * Logged in users can sort tasks into lists.
-* Logged in users can bulk delete tasks from their own lists.
+> Logged in users can bulk delete tasks from their own lists.
 * All users can view lists.
 
-## 5. List Summary
-* Logged in users can fauxlike fauxtweets and fauxcomments.
+## 5. List Summary ******
+* Logged in users can view a summary of a list.
 * Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
 * All users can see how many users have fauxliked a fauxtweet or fauxcomment.
 
-## 6. Search
+## 6. Search ******
 * Logged in users can add fauxtags to their fauxtweets.
 * All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
 
@@ -40,5 +40,4 @@ MemberTheMilk, a Remember The Milk clone, is a website for users to organize and
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
-* Display a list of recent commonly used fauxtags.
-* Users can search for other users to view all of their fauxtweets.
+* Users can post subtasks to their tasks.
