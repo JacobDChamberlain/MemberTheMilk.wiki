@@ -3,7 +3,6 @@ MemberTheMilk, a Remember The Milk clone, is a website for users to organize and
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
-    * asdf
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like searching for tasks).
 * Logged in users are directed to their profile page which displays their tasks.
