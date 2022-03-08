@@ -27,9 +27,16 @@
     * While on any page of the site:
         * I can log out of my account and be redirected to a page displaying recent tasks.
             * So that I can easily log out to keep my information secure.
-## Tasks
+## Create Tasks
+As a logged in user, I want to be able to post new Tasks.
+When I'm on my /home page:
+I can write and submit a new Tasks.
+I can keep an ordered lists of completed and uncompleted tasks
+I can also View tasks
+As a logged in or logged out user, I want to be able to view a selection of the most recent Tasks/Lists.
 
 ## Lists
+
 
 ## List Summary
 
