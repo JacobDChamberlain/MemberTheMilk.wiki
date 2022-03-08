@@ -1,2 +1,2 @@
-# Users
-## Sign Up
+## Users
+### Sign Up
