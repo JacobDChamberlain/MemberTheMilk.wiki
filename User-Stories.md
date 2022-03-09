@@ -31,12 +31,13 @@
 ### Create Tasks
 * As a logged in user, I want to be able to post new Tasks.
     * When I'm on my /home page:
-        * I can write and submit a new Tasks.
-        * I can keep an ordered lists of completed and uncompleted tasks
-        * I can also View tasks
+        * I can write and submit a new Task.
+        * I can keep an ordered lists of completed and uncompleted Tasks
 ### View Tasks
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Tasks.
-
+    * When I'm on the /tasks page:
+        * I can view the ten most recently posted Tasks.
+            * So that I can read and check off items from my to-do list.
 ### Update Tasks
 
 ### Delete Tasks
