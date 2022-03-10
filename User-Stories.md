@@ -78,9 +78,9 @@
 ## List Summary
 ### View List Summary
 * As a logged in user, I want to be able to view a List Summary for each of my Lists.
-    * When I'm on the 
-        * I can
-            * So that I can
+    * When I'm on the /lists/listId page:
+        * I can view a summary of the types of tasks in this list, the actual tasks in this list number of complete tasks, and number of incomplete tasks.
+            * So that I can view my goals at a glance.
 
 ## Search
 ### Create Search
