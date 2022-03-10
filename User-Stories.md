@@ -83,4 +83,4 @@
             * So that I can view my goals at a glance.
 
 ## Search
-As a logged in or logged out user, I want to be able to search the site via keyword or phrase.
+As a logged in user, I want to be able to search for my Tasks by keyword or phrase.
