@@ -83,8 +83,22 @@
             * So that I can
 
 ## Search
-## Create
+### Create Search
+* As a 
+    * When I'm on the 
+        * I can
+            * So that I can
 ### View / Search for Tasks and Lists by keyword or phrase
+* As a 
+    * When I'm on the 
+        * I can
+            * So that I can
+### Update Search
+* As a 
+    * When I'm on the 
+        * I can
+            * So that I can
+### Delete Search
 * As a 
     * When I'm on the 
         * I can
