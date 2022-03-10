@@ -60,6 +60,8 @@
         * I can create a new List.
             * So that I can organize my Tasks by categories I choose to create.
 ### View Lists
+* As a logged in user, I want to be able to view my Lists.
+    * When I'm on the 
 ### Update Lists
 ### Delete Lists
 
