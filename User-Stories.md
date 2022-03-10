@@ -62,11 +62,29 @@
 ### View Lists
 * As a logged in user, I want to be able to view my Lists.
     * When I'm on the 
+        * I can
+            * So that I can
 ### Update Lists
+* As a logged in user, I want to be able to update my Lists.
+    * When I'm on the 
+        * I can
+            * So that I can
 ### Delete Lists
+* As a logged in user, I want to be able to delete my Lists.
+    * When I'm on the 
+        * I can
+            * So that I can
 
 ## List Summary
 ### View List Summary
+* As a logged in user, I want to be able to view a List Summary for each of my Lists.
+    * When I'm on the 
+        * I can
+            * So that I can
 
 ## Search
-> View / Search for Tasks and Lists by keyword or phrase
+### View / Search for Tasks and Lists by keyword or phrase
+* As a 
+    * When I'm on the 
+        * I can
+            * So that I can
