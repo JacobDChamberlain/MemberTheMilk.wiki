@@ -27,6 +27,7 @@
     * While on any page of the site:
         * I can log out of my account and be redirected to a page displaying recent tasks.
             * So that I can easily log out to keep my information secure.
+
 ## Tasks
 ### Create Tasks
 * As a logged in user, I want to be able to post new Tasks.
@@ -38,13 +39,32 @@
     * When I'm on the /tasks page:
         * I can view the ten most recently posted Tasks.
             * So that I can read and check off items from my to-do list.
+    * When I'm on the /tasks/:taskId page:
+        * I can view an individual Task that I have created.
+            * So that I can edit or delete the Task.
 ### Update Tasks
-
+* As a logged in user, I want to be able to update individual Tasks that I have created.
+    * When I'm on the /tasks/:taskId page:
+        * I can update an individual Task.
+            * So that I can correct any previous mistakes made when initial Task creation.
 ### Delete Tasks
+* As a logged in user, I want to be able to delete individual Tasks that I have created.
+    * When I'm on the /tasks/:taskId page:
+        * I can delete an individual Task.
+            * So that I can remove a Task after completion, or if I simply don't want the Task anymore.
 
 ## Lists
-
+### Create Lists
+* As a logged in user, I want to be able to create new Lists.
+    * When I'm on the /tasks page:
+        * I can create a new List.
+            * So that I can organize my Tasks by categories I choose to create.
+### View Lists
+### Update Lists
+### Delete Lists
 
 ## List Summary
+### View List Summary
 
 ## Search
+> View / Search for Tasks and Lists by keyword or phrase
