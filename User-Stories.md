@@ -56,24 +56,24 @@
 ## Lists
 ### Create Lists
 * As a logged in user, I want to be able to create new Lists.
-    * When I'm on the /tasks page:
+    * When I'm on the /lists page:
         * I can create a new List.
             * So that I can organize my Tasks by categories I choose to create.
 ### View Lists
 * As a logged in user, I want to be able to view my Lists.
-    * When I'm on the 
-        * I can
-            * So that I can
+    * When I'm on the /tasks page:
+        * I can view lists from a drop-down menu.
+            * So that I can see how my Tasks can be organized.
 ### Update Lists
 * As a logged in user, I want to be able to update my Lists.
-    * When I'm on the 
-        * I can
-            * So that I can
+    * When I'm on the /lists/:listId page:
+        * I can update the name of an individual List
+            * So that I can be more specific.
 ### Delete Lists
 * As a logged in user, I want to be able to delete my Lists.
-    * When I'm on the 
-        * I can
-            * So that I can
+    * When I'm on the /lists/:listId page:
+        * I can delete an individual List.
+            * So that I can move forward with other Lists and Tasks.
 
 ## List Summary
 ### View List Summary
@@ -83,6 +83,7 @@
             * So that I can
 
 ## Search
+## Create
 ### View / Search for Tasks and Lists by keyword or phrase
 * As a 
     * When I'm on the 
