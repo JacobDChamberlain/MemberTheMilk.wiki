@@ -83,5 +83,4 @@
             * So that I can view my goals at a glance.
 
 ## Search
-### Create Search
-* I can look for stuff in the thing
+As a logged in or logged out user, I want to be able to search the site via keyword or phrase.
