@@ -19,15 +19,21 @@ This page displays the splash page. The login/sign-up button will take the user 
 ### /login
 This page displays a form with which a user can log in Raymond help.
 
-* GET /task
-Users are able to use the search bar to search for tasks.
+
+
+
+
+
+
+
+
 
 # /task
-* GET /application
+* GET /application/:id
 * POST /application/task
 
 ### /task/:id
-Displays tasks created by the user. This page displays Edit and Trash buttons for each task. As well as a checkbox to complete the task.
+Displays tasks created by the user. This page displays Edit and Trash buttons for each task. As well as a checkbox to complete the task. Users are able to use the search bar to search for tasks.
 
 
 
