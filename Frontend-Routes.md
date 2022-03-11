@@ -15,7 +15,7 @@ This page displays a log in form
 ### Splash page
 * GET /
 
-### /
+# /
 This page displays the splash page. The login/sign-up button will take the user to login/sign-up page.
 
 * GET /login
