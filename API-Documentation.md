@@ -4,6 +4,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Tasks
 * A logged in user may delete one of their own Tasks, removing it from the list of visible Tasks without causing a refresh/redirect.
 
+    * POST /api/tasks
     * DELETE /api/tasks/:id
 ## isComplete
 * A logged in user can complete a Task with visible confirmation without causing a refresh/redirect.
