@@ -15,9 +15,13 @@ User-facing routes
 This page displays the splash page. The login/sign-up button will take the user to login/sign-up page.
 
 * GET /login
+* GET /signUp
 
 ### /login
-This page displays a form with which a user can log in Raymond help.
+This page displays a form in which a user can log in.
+
+### /signUp
+This page displays a form in which a user can sign up.
 
 
 
