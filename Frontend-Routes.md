@@ -29,7 +29,7 @@ Displays tasks created by the user. This page displays Edit and Trash buttons fo
 * POST /fauxtweets/:id/fauxcomments
 * DELETE /fauxtweets/:id/fauxcomments
 
-# /lists
+# /list
 
 * POST /lists
 ### /list/:id
