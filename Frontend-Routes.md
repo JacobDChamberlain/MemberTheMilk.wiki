@@ -1,7 +1,7 @@
 # Frontend Routes
 
 User-facing routes
-# /login
+----------------------# /login
 
 ### Log in page
 This page displays a log in form
@@ -10,19 +10,21 @@ This page displays a log in form
 * POST /login
 
 # /signup
-This page displays a signup form.
+----------------------This page displays a signup form.
 
-### Sign up page
-* GET /signup
-* POST /signup
+### Splash page
+* GET /splash-page
 
 ### /
-This page diosplays the splash page. The login/sign-up button will take the user to login/sign-up page.
+This page displays the splash page. The login/sign-up button will take the user to login/sign-up page.
 
 * GET /
 
 ### /login
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a user can log in
+
+DELETE ME
+logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
 
 * POST /login
 
