@@ -27,12 +27,15 @@ This page displays a form in which a user can sign up.
 
 # /login
 
+Allows users to login, if they don't have an account can redirect to sign up page.
+
 
 
 
 
 # /signUp
 
+Allows users to sign up, if they already have an account can redirect to login up page.
 
 
 
