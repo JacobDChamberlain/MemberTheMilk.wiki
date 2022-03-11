@@ -4,6 +4,13 @@ User-facing routes
 
 ### Splash page
 
+
+
+
+
+
+
+
 # /
 This page displays the splash page. The login/sign-up button will take the user to login/sign-up page.
 
