@@ -10,3 +10,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
     * POST /api/tasks/:id/complete
     * DELETE /api/tasks/:id
+
+## Lists
+* A logged in user may create, rename, or delete their created lists.
+
+    *POST /api/lists/:name/create
+    *PATCH /api/lists/:name/update
+    *DELETE /api/lists/:name
