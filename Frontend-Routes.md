@@ -50,6 +50,3 @@ Displays tasks created by the user. This page displays Edit and Trash buttons fo
 * POST /lists
 ### /application/list
 Logged in users have access to creating new lists, these lists can contain user generated tasks. Clicking on a list shows the list summary which contains the number of tasks, number of tasks due, and number of tasks completed.
-
-DELETE ME
-Displays the default list, as well as lists and tasks created by the user. As well as a navigation bar with site's logo, user's icon and sign out. This page displays Edit and Trash buttons for each task. As well as a checkbox to complete the task. Logged in users also have access to creating new lists, these lists can contain user generated tasks. Clicking on a list shows the list summary which contains the number of tasks, number of tasks due, and number of tasks completed.
