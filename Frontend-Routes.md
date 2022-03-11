@@ -1,14 +1,15 @@
 # Frontend Routes
 
 User-facing routes
-> /login
+# /login
 
-* Log in page
-* This page displays a log in form
+### Log in page
+This page displays a log in form
 
-GET /login
-POST /login
-/signup
+* GET /login
+* POST /login
+
+# /signup
 This page displays a signup form.
 
 Sign up page
