@@ -1,7 +1,7 @@
 # Frontend Routes
 
 User-facing routes
-# /login
+> /login
 
 * Log in page
 * This page displays a log in form
