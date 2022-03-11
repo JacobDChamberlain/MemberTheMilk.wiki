@@ -16,8 +16,8 @@ This page displays a form with which a user can log in Raymond help.
 Users are able to use the search bar to search for tasks.
 
 # /task
-* GET /
-* POST /task
+* GET /application
+* POST /application/task
 
 ### /task/:id
 Displays tasks created by the user. This page displays Edit and Trash buttons for each task. As well as a checkbox to complete the task.
@@ -31,7 +31,7 @@ Displays tasks created by the user. This page displays Edit and Trash buttons fo
 # /list
 
 * POST /lists
-### /list/:id
+### /application/list
 Logged in users have access to creating new lists, these lists can contain user generated tasks. Clicking on a list shows the list summary which contains the number of tasks, number of tasks due, and number of tasks completed.
 
 DELETE ME
