@@ -15,6 +15,6 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Lists
 * A logged in user may create, rename, or delete their created lists.
 
-    * POST /api/lists/:name
-    * PATCH /api/lists/:name
-    * DELETE /api/lists/:name
+    * POST /api/lists/:id
+    * PATCH /api/lists/:id
+    * DELETE /api/lists/:id
