@@ -22,7 +22,7 @@ MemberTheMilk, a Remember The Milk clone, is a website for users to organize and
 
 ## 5. List Summary
 * Logged in users can view a summary of a list.
-* List Summary displays number of tests, sorted as either incomplete or complete, along with the time it took to finish the task.
+* List Summary displays number of tasks, sorted as either incomplete or complete, along with the time it took to finish the task.
 
 ## 6. Search
 * Logged in users can search for tasks by keyword or phrase.
