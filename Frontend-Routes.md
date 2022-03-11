@@ -3,7 +3,6 @@
 User-facing routes
 
 ### Splash page
-* GET /
 
 # /
 This page displays the splash page. The login/sign-up button will take the user to login/sign-up page.
@@ -17,7 +16,7 @@ This page displays a form with which a user can log in Raymond help.
 Users are able to use the search bar to search for tasks.
 
 # /task
-
+* GET /
 * POST /task
 
 ### /task/:id
