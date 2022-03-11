@@ -25,7 +25,11 @@ This page displays a form in which a user can sign up.
 
 
 
+
+
 # /login
+
+* POST /application/login
 
 Allows users to login, if they don't have an account can redirect to sign up page.
 
@@ -34,6 +38,8 @@ Allows users to login, if they don't have an account can redirect to sign up pag
 
 
 # /signUp
+
+* POST /application/users
 
 Allows users to sign up, if they already have an account can redirect to login up page.
 
