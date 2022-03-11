@@ -29,10 +29,10 @@ This page displays a form with which a user can log in Raymond help.
 
 
 # /task
-* GET /application/:id
-* POST /application/task
+* GET /application/tasks
+* POST /application/tasks
 
-### /task/:id
+### /tasks/:id
 Displays tasks created by the user. This page displays Edit and Trash buttons for each task. As well as a checkbox to complete the task. Users are able to use the search bar to search for tasks.
 
 
