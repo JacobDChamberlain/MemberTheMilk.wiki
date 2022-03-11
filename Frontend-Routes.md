@@ -22,11 +22,15 @@ Users are able to use the search bar to search for tasks.
 ### /task/:id
 Displays tasks created by the user. This page displays Edit and Trash buttons for each task. As well as a checkbox to complete the task.
 
-* GET /fauxtweets/:id
-* POST /fauxtweets/:id/fauxlikes
-* DELETE /fauxtweets/:id/fauxlikes
-* POST /fauxtweets/:id/fauxcomments
-* DELETE /fauxtweets/:id/fauxcomments
+
+
+
+
+
+
+
+
+
 
 # /list
 
