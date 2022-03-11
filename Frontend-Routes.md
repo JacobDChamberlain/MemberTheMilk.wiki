@@ -16,6 +16,8 @@ This page displays a form with which a user can log in Raymond help.
 * GET /task
 Users are able to use the search bar to search for tasks.
 
+# /task
+
 * POST /task
 
 ### /task/:id
@@ -26,6 +28,8 @@ Displays tasks created by the user. This page displays Edit and Trash buttons fo
 * DELETE /fauxtweets/:id/fauxlikes
 * POST /fauxtweets/:id/fauxcomments
 * DELETE /fauxtweets/:id/fauxcomments
+
+# /lists
 
 * POST /lists
 ### /list/:id
