@@ -21,12 +21,12 @@ This page displays the splash page. The login/sign-up button will take the user 
 * GET /login
 
 ### /login
-This page displays a form with which a user can log in raymond help.
+This page displays a form with which a user can log in Raymond help.
 
-DELETE ME
-logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+* GET /task
+Users are able to use the search bar to search for tasks.
 
-* POST /login
+* POST /task
 
 ### /task/:id
 Displays tasks created by the user. This page displays Edit and Trash buttons for each task. As well as a checkbox to complete the task.
@@ -37,7 +37,7 @@ Displays tasks created by the user. This page displays Edit and Trash buttons fo
 * POST /fauxtweets/:id/fauxcomments
 * DELETE /fauxtweets/:id/fauxcomments
 
-* GET /application
+* POST /lists
 ### /list/:id
 Logged in users have access to creating new lists, these lists can contain user generated tasks. Clicking on a list shows the list summary which contains the number of tasks, number of tasks due, and number of tasks completed.
 
